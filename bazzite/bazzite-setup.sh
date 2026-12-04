@@ -36,7 +36,6 @@ install_flatpaks() {
     io.github.josephmawa.SpellingBee
     io.github.wartybix.Constrict
     io.gitlab.theevilskeleton.Upscaler
-    com.spotify.Client
     com.heroicgameslauncher.hgl
     org.localsend.localsend_app
     org.prismlauncher.PrismLauncher
@@ -45,7 +44,6 @@ install_flatpaks() {
     org.kde.krita
     com.usebottles.bottles
     io.github.plrigaux.sysd-manager
-    io.github.seadve.Mousai
     io.github.swordpuffin.hunt
     com.stremio.Stremio
     org.videolan.VLC
@@ -60,6 +58,17 @@ install_flatpaks() {
     io.github.Faugus.faugus-launcher
     io.github.shiftey.Desktop
     com.feaneron.Boatswain
+    page.codeberg.JakobDev.jdReplace
+    org.gnome.Calculator
+    it.mijorus.collector
+    io.github.nacho.mundi
+    io.github.flattool.Warehouse
+    dev.khcrysalis.PlumeImpactor
+    com.vysp3r.ProtonPlus
+    com.github.tchx84.Flatseal
+    com.github.k4zmu2a.spacecadetpinball
+    com.brave.Browser
+    app.zen_browser.zen
   )
 
   info "Installing Flatpaks..."
@@ -134,7 +143,7 @@ EOF
 }
 
 apply_konsave() {
-  local knsv="solus.knsv"
+  local knsv="bazzite.knsv"
 
   if [[ ! -f "$knsv" ]]; then
     warn "Konsave file '$knsv' not found. Skipping."
@@ -143,7 +152,7 @@ apply_konsave() {
 
   info "Applying konsave profile..."
   quiet konsave -i "$knsv"
-  quiet konsave -a solus
+  quiet konsave -a bazzite
   success "KDE profile applied."
 }
 
